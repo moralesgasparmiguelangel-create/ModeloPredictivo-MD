@@ -1,0 +1,479 @@
+=== Run information ===
+
+Scheme:       weka.classifiers.trees.REPTree -M 50 -V 0.001 -N 3 -S 1 -L 10 -I 0.0
+Relation:     SuperMarket_Demanda_Inventario-weka.filters.unsupervised.attribute.Remove-R1-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rfirst-last-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6-unset-class-temporarily-weka.filters.unsupervised.attribute.Discretize-F-B3-M-1.0-Rlast-precision6
+Instances:    120000
+Attributes:   22
+              month
+              day_of_week
+              is_weekend
+              season
+              is_holiday
+              holiday_type
+              payday_period
+              shopping_peak_period
+              store_type
+              store_region
+              product_department
+              product_perishable
+              shelf_life_days
+              selling_price
+              discount_percent
+              promotion_active
+              promotion_type
+              supplier_lead_time_days
+              reorder_level
+              safety_stock
+              stock_before_transaction
+              units_sold
+Test mode:    split 80.0% train, remainder test
+
+=== Classifier model (full training set) ===
+
+
+REPTree
+============
+
+product_department = Baby Products
+|   promotion_type = Bundle : '(-inf-6.5]' (214/136) [114/71]
+|   promotion_type = Buy One Get One : '(6.5-10.5]' (213/123) [89/59]
+|   promotion_type = Clearance
+|   |   store_region = Central : '(6.5-10.5]' (56/31) [14/8]
+|   |   store_region = East : '(10.5-inf)' (57/33) [31/23]
+|   |   store_region = North : '(6.5-10.5]' (42/27) [24/15]
+|   |   store_region = South : '(-inf-6.5]' (35/20) [29/15]
+|   |   store_region = West : '(-inf-6.5]' (35/21) [17/11]
+|   promotion_type = Fixed Discount : '(6.5-10.5]' (213/137) [113/72]
+|   promotion_type = Loyalty Offer : '(-inf-6.5]' (212/128) [129/75]
+|   promotion_type = No Promotion
+|   |   store_region = Central : '(-inf-6.5]' (496/312) [241/150]
+|   |   store_region = East
+|   |   |   day_of_week = Friday : '(6.5-10.5]' (98/56) [73/43]
+|   |   |   day_of_week = Monday : '(-inf-6.5]' (88/56) [60/34]
+|   |   |   day_of_week = Saturday : '(6.5-10.5]' (106/68) [53/35]
+|   |   |   day_of_week = Sunday : '(-inf-6.5]' (90/56) [53/36]
+|   |   |   day_of_week = Thursday : '(-inf-6.5]' (97/60) [44/25]
+|   |   |   day_of_week = Tuesday : '(6.5-10.5]' (103/63) [42/26]
+|   |   |   day_of_week = Wednesday : '(6.5-10.5]' (82/48) [39/24]
+|   |   store_region = North
+|   |   |   day_of_week = Friday : '(6.5-10.5]' (55/36) [28/14]
+|   |   |   day_of_week = Monday : '(10.5-inf)' (82/48) [32/19]
+|   |   |   day_of_week = Saturday : '(6.5-10.5]' (65/33) [37/23]
+|   |   |   day_of_week = Sunday : '(6.5-10.5]' (64/41) [43/29]
+|   |   |   day_of_week = Thursday : '(-inf-6.5]' (73/40) [42/23]
+|   |   |   day_of_week = Tuesday : '(6.5-10.5]' (66/42) [41/27]
+|   |   |   day_of_week = Wednesday : '(-inf-6.5]' (77/52) [27/16]
+|   |   store_region = South : '(6.5-10.5]' (611/387) [284/185]
+|   |   store_region = West : '(-inf-6.5]' (475/275) [235/156]
+|   promotion_type = Percentage Discount : '(6.5-10.5]' (239/154) [111/73]
+|   promotion_type = Seasonal Offer : '(-inf-6.5]' (234/138) [107/62]
+product_department = Beverages : '(-inf-6.5]' (8904/5652) [4474/2790]
+product_department = Clothing
+|   day_of_week = Friday : '(-inf-6.5]' (410/259) [220/134]
+|   day_of_week = Monday : '(6.5-10.5]' (455/287) [207/137]
+|   day_of_week = Saturday : '(6.5-10.5]' (471/282) [208/132]
+|   day_of_week = Sunday : '(6.5-10.5]' (423/261) [205/127]
+|   day_of_week = Thursday : '(-inf-6.5]' (413/248) [221/132]
+|   day_of_week = Tuesday : '(6.5-10.5]' (395/255) [209/118]
+|   day_of_week = Wednesday : '(-inf-6.5]' (413/247) [194/129]
+product_department = Electronics
+|   promotion_type = Bundle : '(-inf-6.5]' (178/108) [85/53]
+|   promotion_type = Buy One Get One : '(-inf-6.5]' (182/109) [87/57]
+|   promotion_type = Clearance : '(6.5-10.5]' (198/121) [93/60]
+|   promotion_type = Fixed Discount : '(-inf-6.5]' (201/130) [88/58]
+|   promotion_type = Loyalty Offer : '(-inf-6.5]' (165/103) [91/57]
+|   promotion_type = No Promotion
+|   |   season = Autumn : '(-inf-6.5]' (617/378) [309/193]
+|   |   season = Spring : '(-inf-6.5]' (573/358) [294/186]
+|   |   season = Summer
+|   |   |   stock_before_transaction = '(-inf-200.5]' : '(6.5-10.5]' (181/101) [103/64]
+|   |   |   stock_before_transaction = '(200.5-350.5]' : '(-inf-6.5]' (190/112) [117/83]
+|   |   |   stock_before_transaction = '(350.5-inf)' : '(6.5-10.5]' (200/123) [97/60]
+|   |   season = Winter : '(-inf-6.5]' (576/369) [280/169]
+|   promotion_type = Percentage Discount
+|   |   stock_before_transaction = '(-inf-200.5]' : '(6.5-10.5]' (54/29) [34/21]
+|   |   stock_before_transaction = '(200.5-350.5]' : '(6.5-10.5]' (62/35) [33/20]
+|   |   stock_before_transaction = '(350.5-inf)' : '(-inf-6.5]' (69/36) [38/23]
+|   promotion_type = Seasonal Offer
+|   |   season = Autumn : '(10.5-inf)' (41/24) [14/10]
+|   |   season = Spring : '(6.5-10.5]' (52/29) [23/13]
+|   |   season = Summer : '(6.5-10.5]' (39/20) [17/9]
+|   |   season = Winter : '(10.5-inf)' (51/30) [29/17]
+product_department = Food
+|   day_of_week = Friday
+|   |   store_type = Express Store : '(-inf-6.5]' (614/372) [293/199]
+|   |   store_type = Hypermarket : '(-inf-6.5]' (696/449) [386/238]
+|   |   store_type = Neighborhood Store
+|   |   |   promotion_type = Bundle : '(6.5-10.5]' (64/32) [29/23]
+|   |   |   promotion_type = Buy One Get One : '(-inf-6.5]' (54/33) [39/23]
+|   |   |   promotion_type = Clearance : '(-inf-6.5]' (66/45) [31/18]
+|   |   |   promotion_type = Fixed Discount : '(6.5-10.5]' (61/36) [24/13]
+|   |   |   promotion_type = Loyalty Offer : '(6.5-10.5]' (69/42) [27/16]
+|   |   |   promotion_type = No Promotion : '(6.5-10.5]' (749/480) [399/248]
+|   |   |   promotion_type = Percentage Discount : '(10.5-inf)' (65/46) [30/12]
+|   |   |   promotion_type = Seasonal Offer : '(-inf-6.5]' (45/27) [35/21]
+|   |   store_type = Supermarket : '(-inf-6.5]' (1658/1072) [892/534]
+|   |   store_type = Wholesale Store
+|   |   |   stock_before_transaction = '(-inf-200.5]' : '(6.5-10.5]' (121/65) [62/37]
+|   |   |   stock_before_transaction = '(200.5-350.5]' : '(-inf-6.5]' (118/58) [67/48]
+|   |   |   stock_before_transaction = '(350.5-inf)' : '(6.5-10.5]' (129/78) [55/35]
+|   day_of_week = Monday : '(-inf-6.5]' (4557/2840) [2329/1439]
+|   day_of_week = Saturday
+|   |   store_region = Central
+|   |   |   promotion_type = Bundle : '(6.5-10.5]' (47/25) [20/14]
+|   |   |   promotion_type = Buy One Get One : '(6.5-10.5]' (51/32) [17/10]
+|   |   |   promotion_type = Clearance : '(-inf-6.5]' (38/23) [24/11]
+|   |   |   promotion_type = Fixed Discount : '(-inf-6.5]' (45/27) [29/17]
+|   |   |   promotion_type = Loyalty Offer : '(6.5-10.5]' (33/19) [22/15]
+|   |   |   promotion_type = No Promotion : '(-inf-6.5]' (490/302) [270/156]
+|   |   |   promotion_type = Percentage Discount : '(-inf-6.5]' (47/26) [19/10]
+|   |   |   promotion_type = Seasonal Offer : '(10.5-inf)' (39/25) [26/15]
+|   |   store_region = East : '(-inf-6.5]' (1101/707) [578/371]
+|   |   store_region = North
+|   |   |   promotion_type = Bundle : '(-inf-6.5]' (38/22) [21/16]
+|   |   |   promotion_type = Buy One Get One : '(-inf-6.5]' (45/26) [23/15]
+|   |   |   promotion_type = Clearance : '(6.5-10.5]' (37/18) [20/14]
+|   |   |   promotion_type = Fixed Discount : '(-inf-6.5]' (56/32) [19/14]
+|   |   |   promotion_type = Loyalty Offer : '(-inf-6.5]' (37/25) [25/12]
+|   |   |   promotion_type = No Promotion
+|   |   |   |   stock_before_transaction = '(-inf-200.5]' : '(-inf-6.5]' (170/110) [97/54]
+|   |   |   |   stock_before_transaction = '(200.5-350.5]' : '(6.5-10.5]' (189/116) [89/54]
+|   |   |   |   stock_before_transaction = '(350.5-inf)' : '(-inf-6.5]' (194/118) [93/61]
+|   |   |   promotion_type = Percentage Discount : '(10.5-inf)' (47/29) [23/15]
+|   |   |   promotion_type = Seasonal Offer : '(6.5-10.5]' (46/27) [16/8]
+|   |   store_region = South
+|   |   |   store_type = Express Store : '(6.5-10.5]' (137/85) [53/34]
+|   |   |   store_type = Hypermarket : '(10.5-inf)' (114/71) [63/41]
+|   |   |   store_type = Neighborhood Store : '(6.5-10.5]' (262/162) [114/74]
+|   |   |   store_type = Supermarket
+|   |   |   |   season = Autumn : '(6.5-10.5]' (121/76) [44/26]
+|   |   |   |   season = Spring : '(6.5-10.5]' (111/60) [44/29]
+|   |   |   |   season = Summer : '(-inf-6.5]' (128/78) [79/47]
+|   |   |   |   season = Winter : '(6.5-10.5]' (99/62) [69/38]
+|   |   |   store_type = Wholesale Store : '(-inf-6.5]' (67/36) [27/17]
+|   |   store_region = West : '(-inf-6.5]' (736/464) [366/244]
+|   day_of_week = Sunday
+|   |   shelf_life_days = '(-inf-24.5]'
+|   |   |   promotion_type = Bundle : '(10.5-inf)' (57/35) [41/25]
+|   |   |   promotion_type = Buy One Get One : '(6.5-10.5]' (80/45) [37/25]
+|   |   |   promotion_type = Clearance : '(6.5-10.5]' (64/42) [36/20]
+|   |   |   promotion_type = Fixed Discount : '(-inf-6.5]' (77/49) [37/22]
+|   |   |   promotion_type = Loyalty Offer : '(-inf-6.5]' (79/48) [37/25]
+|   |   |   promotion_type = No Promotion
+|   |   |   |   store_type = Express Store : '(-inf-6.5]' (114/69) [61/44]
+|   |   |   |   store_type = Hypermarket : '(6.5-10.5]' (145/88) [82/46]
+|   |   |   |   store_type = Neighborhood Store
+|   |   |   |   |   stock_before_transaction = '(-inf-200.5]' : '(6.5-10.5]' (76/49) [40/23]
+|   |   |   |   |   stock_before_transaction = '(200.5-350.5]' : '(-inf-6.5]' (90/56) [40/26]
+|   |   |   |   |   stock_before_transaction = '(350.5-inf)' : '(10.5-inf)' (84/47) [35/24]
+|   |   |   |   store_type = Supermarket : '(-inf-6.5]' (353/231) [166/108]
+|   |   |   |   store_type = Wholesale Store : '(6.5-10.5]' (77/46) [31/19]
+|   |   |   promotion_type = Percentage Discount : '(6.5-10.5]' (86/55) [32/23]
+|   |   |   promotion_type = Seasonal Offer : '(-inf-6.5]' (84/53) [36/25]
+|   |   shelf_life_days = '(24.5-337.5]' : '(-inf-6.5]' (1496/940) [776/450]
+|   |   shelf_life_days = '(337.5-inf)' : '(-inf-6.5]' (1602/979) [772/474]
+|   day_of_week = Thursday
+|   |   promotion_type = Bundle : '(-inf-6.5]' (230/141) [105/69]
+|   |   promotion_type = Buy One Get One : '(-inf-6.5]' (237/159) [107/63]
+|   |   promotion_type = Clearance : '(6.5-10.5]' (225/137) [113/68]
+|   |   promotion_type = Fixed Discount : '(-inf-6.5]' (230/126) [119/78]
+|   |   promotion_type = Loyalty Offer : '(-inf-6.5]' (245/154) [112/71]
+|   |   promotion_type = No Promotion
+|   |   |   season = Autumn
+|   |   |   |   stock_before_transaction = '(-inf-200.5]' : '(-inf-6.5]' (263/170) [132/81]
+|   |   |   |   stock_before_transaction = '(200.5-350.5]'
+|   |   |   |   |   store_region = Central : '(6.5-10.5]' (43/22) [20/13]
+|   |   |   |   |   store_region = East : '(10.5-inf)' (56/35) [31/21]
+|   |   |   |   |   store_region = North : '(6.5-10.5]' (44/27) [19/8]
+|   |   |   |   |   store_region = South : '(-inf-6.5]' (56/33) [24/11]
+|   |   |   |   |   store_region = West : '(-inf-6.5]' (32/20) [21/12]
+|   |   |   |   stock_before_transaction = '(350.5-inf)' : '(6.5-10.5]' (241/146) [121/70]
+|   |   |   season = Spring
+|   |   |   |   store_type = Express Store : '(6.5-10.5]' (101/60) [55/35]
+|   |   |   |   store_type = Hypermarket : '(-inf-6.5]' (105/62) [69/42]
+|   |   |   |   store_type = Neighborhood Store : '(-inf-6.5]' (198/118) [108/67]
+|   |   |   |   store_type = Supermarket
+|   |   |   |   |   shelf_life_days = '(-inf-24.5]' : '(6.5-10.5]' (94/55) [38/22]
+|   |   |   |   |   shelf_life_days = '(24.5-337.5]' : '(6.5-10.5]' (102/59) [51/33]
+|   |   |   |   |   shelf_life_days = '(337.5-inf)' : '(-inf-6.5]' (90/41) [48/31]
+|   |   |   |   store_type = Wholesale Store : '(6.5-10.5]' (82/46) [23/18]
+|   |   |   season = Summer
+|   |   |   |   store_type = Express Store : '(-inf-6.5]' (123/73) [44/30]
+|   |   |   |   store_type = Hypermarket : '(6.5-10.5]' (122/69) [50/26]
+|   |   |   |   store_type = Neighborhood Store : '(-inf-6.5]' (175/107) [96/58]
+|   |   |   |   store_type = Supermarket
+|   |   |   |   |   discount_percent = '(-inf-2.5]' : '(-inf-6.5]' (97/63) [66/39]
+|   |   |   |   |   discount_percent = '(2.5-17.5]' : '(6.5-10.5]' (103/58) [38/21]
+|   |   |   |   |   discount_percent = '(17.5-inf)' : '(6.5-10.5]' (77/39) [48/32]
+|   |   |   |   store_type = Wholesale Store : '(-inf-6.5]' (57/36) [39/22]
+|   |   |   season = Winter
+|   |   |   |   store_region = Central : '(6.5-10.5]' (124/76) [71/37]
+|   |   |   |   store_region = East : '(6.5-10.5]' (182/105) [81/55]
+|   |   |   |   store_region = North : '(-inf-6.5]' (135/87) [64/41]
+|   |   |   |   store_region = South : '(-inf-6.5]' (164/104) [93/59]
+|   |   |   |   store_region = West : '(6.5-10.5]' (127/80) [64/36]
+|   |   promotion_type = Percentage Discount : '(6.5-10.5]' (227/141) [126/69]
+|   |   promotion_type = Seasonal Offer : '(-inf-6.5]' (223/142) [112/74]
+|   day_of_week = Tuesday
+|   |   promotion_type = Bundle
+|   |   |   store_type = Express Store : '(6.5-10.5]' (32/18) [16/12]
+|   |   |   store_type = Hypermarket : '(-inf-6.5]' (40/25) [13/7]
+|   |   |   store_type = Neighborhood Store : '(-inf-6.5]' (77/49) [22/14]
+|   |   |   store_type = Supermarket : '(6.5-10.5]' (99/59) [35/26]
+|   |   |   store_type = Wholesale Store : '(-inf-6.5]' (19/8) [15/12]
+|   |   promotion_type = Buy One Get One
+|   |   |   store_type = Express Store : '(-inf-6.5]' (28/18) [14/8]
+|   |   |   store_type = Hypermarket : '(-inf-6.5]' (34/18) [12/7]
+|   |   |   store_type = Neighborhood Store : '(6.5-10.5]' (51/31) [34/19]
+|   |   |   store_type = Supermarket : '(10.5-inf)' (83/52) [33/21]
+|   |   |   store_type = Wholesale Store : '(-inf-6.5]' (14/8) [6/3]
+|   |   promotion_type = Clearance
+|   |   |   store_region = Central : '(-inf-6.5]' (44/25) [14/9]
+|   |   |   store_region = East : '(6.5-10.5]' (64/36) [16/5]
+|   |   |   store_region = North : '(6.5-10.5]' (44/25) [28/19]
+|   |   |   store_region = South : '(6.5-10.5]' (63/35) [26/16]
+|   |   |   store_region = West : '(-inf-6.5]' (55/18) [10/6]
+|   |   promotion_type = Fixed Discount : '(-inf-6.5]' (257/148) [113/70]
+|   |   promotion_type = Loyalty Offer
+|   |   |   supplier_lead_time_days = '(-inf-4.5]' : '(-inf-6.5]' (84/47) [33/23]
+|   |   |   supplier_lead_time_days = '(4.5-7.5]' : '(6.5-10.5]' (103/61) [41/23]
+|   |   |   supplier_lead_time_days = '(7.5-inf)' : '(-inf-6.5]' (80/38) [51/30]
+|   |   promotion_type = No Promotion
+|   |   |   store_region = Central
+|   |   |   |   shelf_life_days = '(-inf-24.5]' : '(-inf-6.5]' (155/82) [96/54]
+|   |   |   |   shelf_life_days = '(24.5-337.5]'
+|   |   |   |   |   stock_before_transaction = '(-inf-200.5]' : '(-inf-6.5]' (85/54) [36/23]
+|   |   |   |   |   stock_before_transaction = '(200.5-350.5]' : '(6.5-10.5]' (72/38) [27/11]
+|   |   |   |   |   stock_before_transaction = '(350.5-inf)' : '(-inf-6.5]' (64/40) [31/16]
+|   |   |   |   shelf_life_days = '(337.5-inf)'
+|   |   |   |   |   shopping_peak_period = No : '(-inf-6.5]' (85/42) [63/37]
+|   |   |   |   |   shopping_peak_period = Yes : '(6.5-10.5]' (71/44) [33/21]
+|   |   |   store_region = East : '(6.5-10.5]' (750/462) [404/260]
+|   |   |   store_region = North : '(-inf-6.5]' (534/331) [293/190]
+|   |   |   store_region = South : '(-inf-6.5]' (633/383) [368/227]
+|   |   |   store_region = West : '(-inf-6.5]' (520/299) [231/140]
+|   |   promotion_type = Percentage Discount : '(6.5-10.5]' (236/149) [105/63]
+|   |   promotion_type = Seasonal Offer : '(-inf-6.5]' (222/139) [124/75]
+|   day_of_week = Wednesday : '(-inf-6.5]' (4573/2940) [2325/1475]
+product_department = Health & Wellness
+|   promotion_type = Bundle : '(-inf-6.5]' (222/128) [115/65]
+|   promotion_type = Buy One Get One : '(-inf-6.5]' (223/140) [104/65]
+|   promotion_type = Clearance : '(-inf-6.5]' (222/137) [97/64]
+|   promotion_type = Fixed Discount
+|   |   season = Autumn : '(-inf-6.5]' (69/39) [32/21]
+|   |   season = Spring : '(6.5-10.5]' (58/35) [21/12]
+|   |   season = Summer : '(-inf-6.5]' (57/32) [27/22]
+|   |   season = Winter : '(6.5-10.5]' (51/30) [25/13]
+|   promotion_type = Loyalty Offer : '(-inf-6.5]' (218/117) [99/60]
+|   promotion_type = No Promotion
+|   |   store_region = Central : '(-inf-6.5]' (504/306) [257/153]
+|   |   store_region = East : '(-inf-6.5]' (761/481) [350/220]
+|   |   store_region = North : '(-inf-6.5]' (551/334) [254/157]
+|   |   store_region = South
+|   |   |   day_of_week = Friday : '(6.5-10.5]' (86/45) [51/29]
+|   |   |   day_of_week = Monday : '(6.5-10.5]' (84/53) [37/23]
+|   |   |   day_of_week = Saturday : '(6.5-10.5]' (81/49) [52/38]
+|   |   |   day_of_week = Sunday : '(-inf-6.5]' (80/46) [70/41]
+|   |   |   day_of_week = Thursday : '(-inf-6.5]' (92/57) [40/23]
+|   |   |   day_of_week = Tuesday : '(6.5-10.5]' (89/50) [47/31]
+|   |   |   day_of_week = Wednesday : '(-inf-6.5]' (96/58) [55/35]
+|   |   store_region = West : '(-inf-6.5]' (485/286) [279/180]
+|   promotion_type = Percentage Discount : '(-inf-6.5]' (194/113) [117/77]
+|   promotion_type = Seasonal Offer : '(6.5-10.5]' (239/146) [113/73]
+product_department = Home Goods
+|   day_of_week = Friday : '(6.5-10.5]' (401/257) [173/108]
+|   day_of_week = Monday : '(6.5-10.5]' (365/234) [185/111]
+|   day_of_week = Saturday : '(-inf-6.5]' (388/235) [187/120]
+|   day_of_week = Sunday
+|   |   supplier_lead_time_days = '(-inf-4.5]' : '(-inf-6.5]' (114/80) [60/32]
+|   |   supplier_lead_time_days = '(4.5-7.5]' : '(6.5-10.5]' (118/67) [83/47]
+|   |   supplier_lead_time_days = '(7.5-inf)' : '(-inf-6.5]' (129/83) [70/37]
+|   day_of_week = Thursday : '(-inf-6.5]' (393/252) [170/106]
+|   day_of_week = Tuesday : '(-inf-6.5]' (354/225) [199/121]
+|   day_of_week = Wednesday : '(-inf-6.5]' (351/210) [170/96]
+product_department = Household
+|   promotion_type = Bundle
+|   |   day_of_week = Friday : '(6.5-10.5]' (66/37) [26/15]
+|   |   day_of_week = Monday : '(-inf-6.5]' (63/34) [31/23]
+|   |   day_of_week = Saturday : '(-inf-6.5]' (67/40) [30/14]
+|   |   day_of_week = Sunday : '(-inf-6.5]' (65/37) [25/17]
+|   |   day_of_week = Thursday : '(-inf-6.5]' (57/34) [27/13]
+|   |   day_of_week = Tuesday : '(-inf-6.5]' (52/32) [38/23]
+|   |   day_of_week = Wednesday : '(-inf-6.5]' (60/35) [21/9]
+|   promotion_type = Buy One Get One : '(6.5-10.5]' (397/248) [210/125]
+|   promotion_type = Clearance
+|   |   day_of_week = Friday : '(-inf-6.5]' (59/32) [29/17]
+|   |   day_of_week = Monday : '(-inf-6.5]' (55/29) [29/16]
+|   |   day_of_week = Saturday : '(-inf-6.5]' (61/39) [29/14]
+|   |   day_of_week = Sunday : '(6.5-10.5]' (73/38) [32/20]
+|   |   day_of_week = Thursday : '(6.5-10.5]' (60/30) [28/22]
+|   |   day_of_week = Tuesday : '(6.5-10.5]' (55/37) [26/14]
+|   |   day_of_week = Wednesday : '(-inf-6.5]' (44/27) [31/23]
+|   promotion_type = Fixed Discount : '(-inf-6.5]' (405/263) [187/117]
+|   promotion_type = Loyalty Offer : '(-inf-6.5]' (437/284) [211/119]
+|   promotion_type = No Promotion
+|   |   day_of_week = Friday : '(-inf-6.5]' (754/465) [394/243]
+|   |   day_of_week = Monday
+|   |   |   store_type = Express Store : '(-inf-6.5]' (108/58) [44/31]
+|   |   |   store_type = Hypermarket : '(6.5-10.5]' (125/79) [67/45]
+|   |   |   store_type = Neighborhood Store : '(-inf-6.5]' (214/132) [98/57]
+|   |   |   store_type = Supermarket : '(6.5-10.5]' (296/175) [144/89]
+|   |   |   store_type = Wholesale Store : '(6.5-10.5]' (52/31) [26/12]
+|   |   day_of_week = Saturday
+|   |   |   season = Autumn : '(6.5-10.5]' (177/108) [90/51]
+|   |   |   season = Spring
+|   |   |   |   store_type = Express Store : '(10.5-inf)' (24/15) [11/7]
+|   |   |   |   store_type = Hypermarket : '(6.5-10.5]' (25/10) [13/7]
+|   |   |   |   store_type = Neighborhood Store : '(-inf-6.5]' (50/31) [26/13]
+|   |   |   |   store_type = Supermarket : '(-inf-6.5]' (67/42) [34/24]
+|   |   |   |   store_type = Wholesale Store : '(6.5-10.5]' (16/8) [6/3]
+|   |   |   season = Summer : '(-inf-6.5]' (198/119) [98/59]
+|   |   |   season = Winter : '(6.5-10.5]' (173/113) [97/62]
+|   |   day_of_week = Sunday : '(-inf-6.5]' (733/436) [393/236]
+|   |   day_of_week = Thursday
+|   |   |   store_region = Central : '(6.5-10.5]' (143/86) [60/35]
+|   |   |   store_region = East
+|   |   |   |   store_type = Express Store : '(6.5-10.5]' (17/5) [9/5]
+|   |   |   |   store_type = Hypermarket : '(-inf-6.5]' (34/18) [15/10]
+|   |   |   |   store_type = Neighborhood Store : '(6.5-10.5]' (64/38) [22/13]
+|   |   |   |   store_type = Supermarket : '(-inf-6.5]' (69/40) [24/14]
+|   |   |   |   store_type = Wholesale Store : '(6.5-10.5]' (17/8) [8/5]
+|   |   |   store_region = North : '(-inf-6.5]' (128/69) [62/40]
+|   |   |   store_region = South : '(-inf-6.5]' (145/92) [90/52]
+|   |   |   store_region = West : '(-inf-6.5]' (116/60) [56/35]
+|   |   day_of_week = Tuesday : '(6.5-10.5]' (778/484) [344/223]
+|   |   day_of_week = Wednesday : '(6.5-10.5]' (763/485) [401/254]
+|   promotion_type = Percentage Discount : '(6.5-10.5]' (415/264) [203/131]
+|   promotion_type = Seasonal Offer : '(6.5-10.5]' (445/279) [191/123]
+product_department = Personal Care
+|   promotion_type = Bundle : '(-inf-6.5]' (286/160) [150/96]
+|   promotion_type = Buy One Get One
+|   |   shelf_life_days = '(-inf-24.5]' : '(6.5-10.5]' (114/69) [51/32]
+|   |   shelf_life_days = '(24.5-337.5]' : '(6.5-10.5]' (100/57) [46/28]
+|   |   shelf_life_days = '(337.5-inf)' : '(-inf-6.5]' (102/53) [45/28]
+|   promotion_type = Clearance : '(-inf-6.5]' (284/166) [154/95]
+|   promotion_type = Fixed Discount
+|   |   day_of_week = Friday : '(-inf-6.5]' (51/28) [24/15]
+|   |   day_of_week = Monday : '(6.5-10.5]' (33/21) [19/9]
+|   |   day_of_week = Saturday : '(-inf-6.5]' (46/29) [21/11]
+|   |   day_of_week = Sunday : '(6.5-10.5]' (45/25) [18/13]
+|   |   day_of_week = Thursday : '(-inf-6.5]' (39/19) [16/9]
+|   |   day_of_week = Tuesday : '(10.5-inf)' (44/26) [22/15]
+|   |   day_of_week = Wednesday : '(6.5-10.5]' (61/43) [22/9]
+|   promotion_type = Loyalty Offer
+|   |   day_of_week = Friday : '(6.5-10.5]' (49/27) [16/11]
+|   |   day_of_week = Monday : '(-inf-6.5]' (52/31) [23/17]
+|   |   day_of_week = Saturday : '(-inf-6.5]' (42/24) [27/17]
+|   |   day_of_week = Sunday : '(6.5-10.5]' (31/17) [25/15]
+|   |   day_of_week = Thursday : '(-inf-6.5]' (51/30) [20/12]
+|   |   day_of_week = Tuesday : '(6.5-10.5]' (45/30) [25/15]
+|   |   day_of_week = Wednesday : '(-inf-6.5]' (33/18) [19/12]
+|   promotion_type = No Promotion
+|   |   season = Autumn
+|   |   |   store_type = Express Store : '(6.5-10.5]' (111/64) [67/42]
+|   |   |   store_type = Hypermarket : '(-inf-6.5]' (160/94) [61/39]
+|   |   |   store_type = Neighborhood Store : '(6.5-10.5]' (230/132) [121/72]
+|   |   |   store_type = Supermarket
+|   |   |   |   day_of_week = Friday : '(10.5-inf)' (39/26) [30/18]
+|   |   |   |   day_of_week = Monday : '(-inf-6.5]' (41/14) [24/13]
+|   |   |   |   day_of_week = Saturday : '(-inf-6.5]' (61/39) [25/12]
+|   |   |   |   day_of_week = Sunday : '(-inf-6.5]' (72/40) [18/8]
+|   |   |   |   day_of_week = Thursday : '(6.5-10.5]' (47/29) [31/16]
+|   |   |   |   day_of_week = Tuesday : '(6.5-10.5]' (58/32) [24/13]
+|   |   |   |   day_of_week = Wednesday : '(-inf-6.5]' (57/39) [27/14]
+|   |   |   store_type = Wholesale Store : '(-inf-6.5]' (74/46) [44/31]
+|   |   season = Spring
+|   |   |   supplier_lead_time_days = '(-inf-4.5]' : '(6.5-10.5]' (278/171) [119/75]
+|   |   |   supplier_lead_time_days = '(4.5-7.5]' : '(-inf-6.5]' (353/206) [191/121]
+|   |   |   supplier_lead_time_days = '(7.5-inf)' : '(6.5-10.5]' (338/214) [164/101]
+|   |   season = Summer
+|   |   |   store_type = Express Store : '(6.5-10.5]' (147/91) [69/44]
+|   |   |   store_type = Hypermarket : '(10.5-inf)' (152/95) [62/37]
+|   |   |   store_type = Neighborhood Store : '(-inf-6.5]' (269/178) [132/83]
+|   |   |   store_type = Supermarket : '(-inf-6.5]' (411/254) [183/111]
+|   |   |   store_type = Wholesale Store : '(6.5-10.5]' (72/42) [41/23]
+|   |   season = Winter
+|   |   |   store_region = Central : '(-inf-6.5]' (201/121) [77/52]
+|   |   |   store_region = East : '(6.5-10.5]' (258/159) [120/64]
+|   |   |   store_region = North : '(6.5-10.5]' (199/123) [89/52]
+|   |   |   store_region = South : '(6.5-10.5]' (201/126) [107/68]
+|   |   |   store_region = West : '(-inf-6.5]' (160/83) [86/51]
+|   promotion_type = Percentage Discount : '(-inf-6.5]' (337/199) [172/105]
+|   promotion_type = Seasonal Offer
+|   |   season = Autumn : '(-inf-6.5]' (58/38) [41/26]
+|   |   season = Spring : '(-inf-6.5]' (68/39) [33/17]
+|   |   season = Summer : '(6.5-10.5]' (78/44) [28/15]
+|   |   season = Winter : '(-inf-6.5]' (80/50) [28/11]
+product_department = Pet Supplies
+|   promotion_type = Bundle : '(6.5-10.5]' (216/134) [122/80]
+|   promotion_type = Buy One Get One : '(6.5-10.5]' (225/138) [108/72]
+|   promotion_type = Clearance : '(6.5-10.5]' (227/137) [109/73]
+|   promotion_type = Fixed Discount : '(-inf-6.5]' (205/125) [97/51]
+|   promotion_type = Loyalty Offer : '(6.5-10.5]' (241/154) [118/59]
+|   promotion_type = No Promotion
+|   |   discount_percent = '(-inf-2.5]' : '(6.5-10.5]' (1062/674) [508/310]
+|   |   discount_percent = '(2.5-17.5]'
+|   |   |   day_of_week = Friday : '(6.5-10.5]' (137/85) [71/48]
+|   |   |   day_of_week = Monday : '(6.5-10.5]' (159/89) [72/50]
+|   |   |   day_of_week = Saturday : '(6.5-10.5]' (168/100) [67/34]
+|   |   |   day_of_week = Sunday : '(6.5-10.5]' (131/76) [72/52]
+|   |   |   day_of_week = Thursday : '(-inf-6.5]' (126/77) [83/51]
+|   |   |   day_of_week = Tuesday : '(6.5-10.5]' (135/74) [57/40]
+|   |   |   day_of_week = Wednesday : '(6.5-10.5]' (140/78) [63/39]
+|   |   discount_percent = '(17.5-inf)' : '(-inf-6.5]' (823/514) [433/262]
+|   promotion_type = Percentage Discount : '(6.5-10.5]' (194/119) [113/74]
+|   promotion_type = Seasonal Offer : '(6.5-10.5]' (251/153) [116/63]
+product_department = Stationery
+|   promotion_type = Bundle : '(-inf-6.5]' (107/65) [61/41]
+|   promotion_type = Buy One Get One : '(-inf-6.5]' (129/79) [55/30]
+|   promotion_type = Clearance : '(-inf-6.5]' (126/71) [41/21]
+|   promotion_type = Fixed Discount : '(6.5-10.5]' (107/70) [56/34]
+|   promotion_type = Loyalty Offer : '(6.5-10.5]' (127/67) [53/36]
+|   promotion_type = No Promotion
+|   |   day_of_week = Friday : '(-inf-6.5]' (226/144) [115/69]
+|   |   day_of_week = Monday : '(-inf-6.5]' (226/141) [108/64]
+|   |   day_of_week = Saturday : '(-inf-6.5]' (189/119) [106/76]
+|   |   day_of_week = Sunday : '(6.5-10.5]' (203/110) [103/62]
+|   |   day_of_week = Thursday : '(6.5-10.5]' (218/129) [93/55]
+|   |   day_of_week = Tuesday : '(-inf-6.5]' (207/129) [106/69]
+|   |   day_of_week = Wednesday
+|   |   |   month = '(-inf-4.5]' : '(6.5-10.5]' (88/48) [31/21]
+|   |   |   month = '(4.5-8.5]' : '(6.5-10.5]' (61/31) [34/20]
+|   |   |   month = '(8.5-inf)' : '(-inf-6.5]' (62/34) [34/18]
+|   promotion_type = Percentage Discount : '(6.5-10.5]' (115/73) [57/37]
+|   promotion_type = Seasonal Offer : '(-inf-6.5]' (127/80) [61/44]
+
+Size of the tree : 409
+
+Time taken to build model: 0.85 seconds
+
+=== Evaluation on test split ===
+
+Time taken to test model on test split: 0.06 seconds
+
+=== Summary ===
+
+Correctly Classified Instances        8657               36.0708 %
+Incorrectly Classified Instances     15343               63.9292 %
+Kappa statistic                         -0.003 
+Mean absolute error                      0.4416
+Root mean squared error                  0.4709
+Relative absolute error                100.0185 %
+Root relative squared error            100.2317 %
+Total Number of Instances            24000     
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.699    0.702    0.368      0.699    0.482      -0.003   0.499     0.368     '(-inf-6.5]'
+                 0.283    0.286    0.349      0.283    0.313      -0.003   0.496     0.348     '(6.5-10.5]'
+                 0.012    0.014    0.247      0.012    0.023      -0.009   0.508     0.284     '(10.5-inf)'
+Weighted Avg.    0.361    0.364    0.327      0.361    0.294      -0.005   0.501     0.337     
+
+=== Confusion Matrix ===
+
+    a    b    c   <-- classified as
+ 6185 2534  129 |    a = '(-inf-6.5]'
+ 5932 2390  121 |    b = '(6.5-10.5]'
+ 4707 1920   82 |    c = '(10.5-inf)'
+
