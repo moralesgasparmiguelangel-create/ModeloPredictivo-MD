@@ -66,9 +66,11 @@ En operaciones de supermercado con alto volumen de referencias y productos perec
 ├── datos/
 │   ├── BD_limpio_transacciones_SuperMarket.csv
 │   └── BD_Weka_Demanda_Inventario.arff
+│   └── SuperMarket_Corregido.arff
 ├── resultados_weka/
 │   ├── reptree_output.txt
 │   └── j48_output.txt
+│   └── Resultados_Corregidos.txt
 ├── docs/
 │   └── Reporte_Proyecto_Demanda.pdf
 └── README.md
