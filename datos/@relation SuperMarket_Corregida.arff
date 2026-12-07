@@ -1,0 +1,97 @@
+@relation SuperMarket_Corregida
+
+@attribute product_department {Food, Beverages, Personal_Care, Electronics, Household, Baby_Products}
+@attribute day_of_week {Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday}
+@attribute is_weekend {No, Yes}
+@attribute payday_period {No, Yes}
+@attribute promotion_active {No, Yes}
+@attribute discount_percent numeric
+@attribute ventas_semana_pasada numeric
+@attribute promedio_movil_7d numeric
+@attribute nivel_demanda {Baja, Media, Alta}
+
+@data
+Food,Friday,No,Yes,Yes,15.0,420,410,Alta
+Food,Saturday,Yes,Yes,Yes,20.0,480,465,Alta
+Food,Sunday,Yes,Yes,No,0.0,450,440,Alta
+Food,Monday,No,No,No,0.0,180,190,Baja
+Food,Tuesday,No,No,No,5.0,195,200,Baja
+Food,Wednesday,No,No,Yes,10.0,260,250,Media
+Food,Thursday,No,No,No,0.0,240,245,Media
+Beverages,Friday,No,Yes,Yes,15.0,390,380,Alta
+Beverages,Saturday,Yes,No,Yes,25.0,410,400,Alta
+Beverages,Sunday,Yes,No,Yes,15.0,375,370,Alta
+Beverages,Monday,No,No,No,0.0,140,150,Baja
+Beverages,Tuesday,No,No,No,0.0,155,160,Baja
+Beverages,Wednesday,No,Yes,No,5.0,280,270,Media
+Beverages,Thursday,No,No,Yes,10.0,250,255,Media
+Personal_Care,Saturday,Yes,Yes,Yes,20.0,310,305,Alta
+Personal_Care,Sunday,Yes,Yes,No,0.0,295,290,Media
+Personal_Care,Monday,No,No,No,0.0,110,115,Baja
+Personal_Care,Tuesday,No,No,Yes,10.0,175,180,Media
+Personal_Care,Wednesday,No,No,No,0.0,120,125,Baja
+Personal_Care,Thursday,No,Yes,Yes,15.0,290,285,Alta
+Personal_Care,Friday,No,Yes,No,0.0,270,265,Media
+Electronics,Saturday,Yes,Yes,Yes,30.0,190,185,Alta
+Electronics,Sunday,Yes,Yes,Yes,25.0,175,170,Alta
+Electronics,Monday,No,No,No,0.0,45,50,Baja
+Electronics,Tuesday,No,No,No,0.0,50,52,Baja
+Electronics,Wednesday,No,No,Yes,10.0,95,90,Media
+Electronics,Thursday,No,No,No,5.0,60,65,Baja
+Electronics,Friday,No,Yes,Yes,20.0,165,160,Alta
+Household,Saturday,Yes,Yes,Yes,15.0,340,330,Alta
+Household,Sunday,Yes,No,No,0.0,260,255,Media
+Household,Monday,No,No,No,0.0,130,135,Baja
+Household,Tuesday,No,No,Yes,10.0,210,205,Media
+Household,Wednesday,No,No,No,0.0,145,140,Baja
+Household,Thursday,No,Yes,No,0.0,235,230,Media
+Household,Friday,No,Yes,Yes,15.0,320,315,Alta
+Baby_Products,Saturday,Yes,Yes,Yes,20.0,280,275,Alta
+Baby_Products,Sunday,Yes,Yes,No,0.0,250,245,Media
+Baby_Products,Monday,No,No,No,0.0,125,130,Baja
+Baby_Products,Tuesday,No,No,Yes,10.0,190,185,Media
+Baby_Products,Wednesday,No,No,No,0.0,135,140,Baja
+Baby_Products,Thursday,No,Yes,Yes,15.0,265,260,Alta
+Baby_Products,Friday,No,Yes,No,0.0,220,215,Media
+Food,Friday,No,No,Yes,15.0,330,325,Media
+Food,Saturday,Yes,No,Yes,20.0,405,395,Alta
+Food,Sunday,Yes,No,No,0.0,340,335,Media
+Food,Monday,No,Yes,No,0.0,230,225,Media
+Food,Tuesday,No,No,No,0.0,170,175,Baja
+Food,Wednesday,No,No,Yes,15.0,275,270,Media
+Food,Thursday,No,Yes,Yes,10.0,360,350,Alta
+Beverages,Friday,No,No,Yes,20.0,355,345,Alta
+Beverages,Saturday,Yes,Yes,Yes,25.0,460,450,Alta
+Beverages,Sunday,Yes,Yes,No,0.0,395,390,Alta
+Beverages,Monday,No,No,Yes,10.0,210,205,Media
+Beverages,Tuesday,No,No,No,0.0,145,150,Baja
+Beverages,Wednesday,No,No,No,0.0,160,165,Baja
+Beverages,Thursday,No,Yes,Yes,15.0,350,340,Alta
+Personal_Care,Friday,No,No,Yes,15.0,235,230,Media
+Personal_Care,Saturday,Yes,No,Yes,20.0,285,280,Alta
+Personal_Care,Sunday,Yes,No,No,0.0,215,210,Media
+Personal_Care,Monday,No,Yes,No,0.0,165,160,Baja
+Personal_Care,Tuesday,No,No,No,0.0,115,120,Baja
+Personal_Care,Wednesday,No,No,Yes,10.0,185,180,Media
+Personal_Care,Thursday,No,No,No,0.0,130,135,Baja
+Electronics,Friday,No,No,Yes,15.0,110,105,Media
+Electronics,Saturday,Yes,No,Yes,25.0,160,155,Alta
+Electronics,Sunday,Yes,No,No,0.0,85,88,Media
+Electronics,Monday,No,Yes,No,0.0,70,72,Baja
+Electronics,Tuesday,No,No,Yes,10.0,90,92,Media
+Electronics,Wednesday,No,No,No,0.0,48,50,Baja
+Electronics,Thursday,No,Yes,No,0.0,80,82,Media
+Household,Friday,No,No,Yes,10.0,245,240,Media
+Household,Saturday,Yes,No,Yes,20.0,315,310,Alta
+Household,Sunday,Yes,Yes,Yes,15.0,335,325,Alta
+Household,Monday,No,No,Yes,10.0,195,190,Media
+Household,Tuesday,No,No,No,0.0,135,140,Baja
+Household,Wednesday,No,Yes,No,0.0,220,215,Media
+Household,Thursday,No,No,Yes,15.0,255,250,Media
+Baby_Products,Friday,No,No,Yes,15.0,230,225,Media
+Baby_Products,Saturday,Yes,No,Yes,20.0,275,270,Alta
+Baby_Products,Sunday,Yes,No,No,0.0,205,200,Media
+Baby_Products,Monday,No,Yes,No,0.0,160,155,Baja
+Baby_Products,Tuesday,No,No,No,0.0,120,125,Baja
+Baby_Products,Wednesday,No,Yes,Yes,10.0,215,210,Media
+Baby_Products,Thursday,No,No,No,0.0,140,145,Baja
